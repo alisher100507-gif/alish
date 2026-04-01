@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алишер | Басты бет</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">AlisherSite</div>
+
+    <nav class="menu">
+      <a href="index.html" class="active">Басты бет</a>
+      <a href="blog.html">Блог</a>
+      <a href="vizitka.html">Визитка</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Сәлем, мен Алишермін</h1>
+        <p class="role">2-курс студенті • Болашақ информатика мұғалімі</p>
+        <p class="desc">
+          Мен информатика пәнін мектеп кезінен жақсы көремін. 
+          Қазіргі таңда ЕҰУ-да оқимын. 
+          Мақсатым — технологияны оқушыларға түсінікті әрі қызықты етіп үйрету.
+        </p>
+
+        <div class="actions">
+          <a href="blog.html" class="btn">Блогты ашу</a>
+          <a href="vizitka.html" class="btn outline">Визитканы көру</a>
+          <button id="themeToggle" class="btn ghost" type="button">Түнгі режим</button>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="myphoto.jpg" alt="Алишердің фотосы" class="avatar-large">
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Мен туралы қысқаша</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <span class="label">Қала</span>
+          <span class="value">Қостанай</span>
+        </div>
+        <div class="info-box">
+          <span class="label">Оқу орны</span>
+          <span class="value">ЕҰУ</span>
+        </div>
+        <div class="info-box">
+          <span class="label">Қызығушылық</span>
+          <span class="value">HTML • CSS • JavaScript</span>
+        </div>
+        <div class="info-box">
+          <span class="label">Мақсат</span>
+          <span class="value">Жақсы мұғалім болу</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Дағдыларым</h2>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Web Design</span>
+        <span class="skill">Teaching</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> • Автор: Алишер</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

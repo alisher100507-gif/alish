@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алишер | Визитка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">AlisherSite</div>
+
+    <nav class="menu">
+      <a href="index.html">Басты бет</a>
+      <a href="blog.html">Блог</a>
+      <a href="vizitka.html" class="active">Визитка</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="vizitka-card">
+      <div class="vizitka-top">
+        <img src="myphoto.jpg" alt="Алишердің фотосы" class="avatar">
+        <div>
+          <h1>Алишер</h1>
+          <p class="role">2-курс студенті • Болашақ информатика мұғалімі</p>
+        </div>
+      </div>
+
+      <p class="about">
+        Мен информатика пәнін мектеп кезінен жақсы көремін. Қазіргі таңда ЕҰУ-да білім алып жатырмын.
+        Менің мақсатым — технологияны оқушыларға түсінікті, қызықты және тиімді түрде үйрету.
+      </p>
+      <section class="section-card">
+  <h2>Календарь</h2>
+
+  <div class="calendar">
+
+    <div class="cal-row">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <button onclick="showDay(1)">1</button>
+    </div>
+
+    <div class="cal-row">
+      <button onclick="showDay(2)">2</button>
+      <button onclick="showDay(3)">3</button>
+      <button onclick="showDay(4)">4</button>
+      <button onclick="showDay(5)">5</button>
+      <button onclick="showDay(6)">6</button>
+      <button onclick="showDay(7)">7</button>
+      <button onclick="showDay(8)" class="special">8</button>
+    </div>
+
+    <div class="cal-row">
+      <button onclick="showDay(9)" class="special">9</button>
+      <button onclick="showDay(10)">10</button>
+      <button onclick="showDay(11)">11</button>
+      <button onclick="showDay(12)">12</button>
+      <button onclick="showDay(13)">13</button>
+      <button onclick="showDay(14)">14</button>
+      <button onclick="showDay(15)">15</button>
+    </div>
+
+    <div class="cal-row">
+      <button onclick="showDay(16)">16</button>
+      <button onclick="showDay(17)">17</button>
+      <button onclick="showDay(18)">18</button>
+      <button onclick="showDay(19)">19</button>
+      <button onclick="showDay(20)">20</button>
+      <button onclick="showDay(21)" class="special">21</button>
+      <button onclick="showDay(22)" class="special">22</button>
+    </div>
+
+    <div class="cal-row">
+      <button onclick="showDay(23)" class="special">23</button>
+      <button onclick="showDay(24)">24</button>
+      <button onclick="showDay(25)">25</button>
+      <button onclick="showDay(26)">26</button>
+      <button onclick="showDay(27)">27</button>
+      <button onclick="showDay(28)">28</button>
+      <button onclick="showDay(29)">29</button>
+    </div>
+
+    <div class="cal-row">
+      <button onclick="showDay(30)">30</button>
+      <button onclick="showDay(31)">31</button>
+    </div>
+
+  </div>
+
+  <div id="dayInfo" class="day-info"></div>
+</section>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <span class="label">Қала</span>
+          <span class="value">Қостанай</span>
+        </div>
+        <div class="info-box">
+          <span class="label">Оқу орны</span>
+          <span class="value">ЕҰУ</span>
+        </div>
+        <div class="info-box">
+          <span class="label">Бағыт</span>
+          <span class="value">HTML • CSS • Web</span>
+        </div>
+        <div class="info-box">
+          <span class="label">Мақсат</span>
+          <span class="value">Жақсы мұғалім болу</span>
+        </div>
+      </div>
+
+      <div class="contact-box">
+        <h2>Байланыс</h2>
+        <p><strong>Gmail:</strong> alisher100507@gmail.com</p>
+        <p><strong>Телефон:</strong> +7-777-689-59-00</p>
+        <p><strong>Telegram:</strong> @ggAlish</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> • Автор: Алишер</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
